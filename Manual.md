@@ -33,11 +33,11 @@ The number of phenotypic and genotypic records that will be included in the geno
 
 The number of SNPs for which the individuals are genotyped. 
 
-*FixedEffects
+* FixedEffects
 
 The number of fixed effects that are to be included in the analysis.
 
-*RandomEffects
+* RandomEffects
 
 The number of random (non-SNP) effects, included in the analysis. Usually these are the marker-by-environment interaction effects.
 
@@ -84,7 +84,7 @@ Convergence criterion. Convergence is reached when the relative change of the va
 
 Defines the maximal number of iterations to reach convergence. When convergence is not reached, it is recommended to change the values of Lambda and Epsilon before changing the maximum number of iterations.
 
-#Data files
+# Data files
 
 The data files for the dense effects should be in binary format where elements are stored as 64 bit floating-points. For the sparse effects, the CSR (Compressed Sparse Row) format is used, which comes down to a normal text file with the following elements in respective order (line per line):
 * Number of rows of the matrix (NROWS)
