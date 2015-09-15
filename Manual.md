@@ -87,11 +87,11 @@ Defines the maximal number of iterations to reach convergence. When convergence 
 #Data files
 
 The data files for the dense effects should be in binary format where elements are stored as 64 bit floating-points. For the sparse effects, the CSR (Compressed Sparse Row) format is used, which comes down to a normal text file with the following elements in respective order (line per line):
-*Number of rows of the matrix (NROWS)
-*Number of columns of the matrix (NCOLS)
-*Number of nonzeroes of the matrix (NNZ)
-*NROWS elements of the row pointer, which has as elements the starting position of the different rows in the arrays of the values and their column indices.
-*NNZ elements of the array of column indices, which contains the column indices for the values at the corresponding position in the array of the nonzero values.
-*NNZ elements of the array of nonzero values, which contains the values of the nonzero elements in the matrix, going through the matrix row-wise. So first are listed the nonzero elements in row 1, than those in row 2, etc.
+* Number of rows of the matrix (NROWS)
+* Number of columns of the matrix (NCOLS)
+* Number of nonzeroes of the matrix (NNZ)
+* NROWS elements of the row pointer, which has as elements the starting position of the different rows in the arrays of the values and their column indices.
+* NNZ elements of the array of column indices, which contains the column indices for the values at the corresponding position in the array of the nonzero values.
+* NNZ elements of the array of nonzero values, which contains the values of the nonzero elements in the matrix, going through the matrix row-wise. So first are listed the nonzero elements in row 1, than those in row 2, etc.
 
 More information on the CSR format can be found in http://netlib.org/linalg/html_templates/node91.html#SECTION00931100000000000000
