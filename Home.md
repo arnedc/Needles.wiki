@@ -10,4 +10,4 @@ Installation instructions can be found on the [installation](https://github.com/
 
 Usage and input options are described in the [manual](https://github.com/arnedc/Needles/wiki/Manual).
 
-Copyright and license issues are discussed [here](https://github.com/arnedc/Needles.wiki.git)
+Copyright and license issues are discussed [here](https://github.com/arnedc/Needles/wiki/License)
